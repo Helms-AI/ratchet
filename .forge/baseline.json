@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "2eff40e022f701cd7a2f74e18ddcd9f93648d4b9facf8b201c4908da90abc6d6"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "e134eb91cbc3fcbefad085b9b0d279f10352eaed94af39672b65415c40ce4cbf"
+    },
+    {
+      "path": ".antigravity-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "4d3aee4bf8762b2d6fd78669c2ef9f3fcec02ba8470e42811044e352e7ca9d6d"
+    },
+    {
+      "path": "package.json",
+      "owner": "shared",
+      "sha256": "58c243150848a2bf3371f0ac46d843c1b47944590f9070a5b677650a75b5e023"
+    },
+    {
+      "path": "site/package.json",
+      "owner": "shared",
+      "sha256": "7bdfd3c97386ad81374319b6cfb584448f3fc5afb776139610dc96256352a7b7"
+    },
+    {
+      "path": "site/package-lock.json",
+      "owner": "shared",
+      "sha256": "c99fadcfee26b87cf8ef4ad91efaf0bb059507ceceecb60d1138fcf1e40ec7bb"
+    },
+    {
+      "path": "vendor.json",
+      "owner": "shared",
+      "sha256": "2edd29150932f9bc2d5d8e975805f1e266ff0e666846860d84cddf703dd2f63a"
+    },
+    {
+      "path": "scripts/check-lifecycle.mts",
+      "owner": "shared",
+      "sha256": "90b67132692798b1a18e885f36c78a27dfbd3dbfb07818d83312705477e7f098"
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "owner": "shared",
+      "sha256": "3db12a536ee837c80b23363e9d19a08df85ab9016ea1b541a7f427747bebb6f5"
+    },
+    {
+      "path": ".githooks/pre-push",
+      "owner": "shared",
+      "sha256": "803d681fbfb18c5c26b47a1971c746d1b6a28f2e9e958f6e0905880d8d016cf6"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "owner": "shared",
+      "sha256": "b648219bf78c162976f0df28fdae93b395fce60b30f02c48ab16b118a701f351"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "owner": "shared",
+      "sha256": "7c2c0ed08690f66b83e547623864861868aa999cefa443121ea2187b9f4bf0e2"
+    },
+    {
+      "path": ".github/workflows/deploy-site.yml",
+      "owner": "shared",
+      "sha256": "bf0f4cc261d80b01bb1d0b1912148f1004f8e1d85e3d08c0ab8f9fa1743928de"
+    },
+    {
+      "path": ".github/workflows/vendor.yml",
+      "owner": "shared",
+      "sha256": "086a03d4a413f75b464f21ce6934ee88706002ed93db702fb05e57f640296ec5"
+    },
+    {
+      "path": ".github/workflows/forge-check.yml",
+      "owner": "shared",
+      "sha256": "71555d4afd1fd18d6968d75b81999d6ceb7d5761928d2aef98c578e5bef0714b"
+    },
+    {
+      "path": ".github/workflows/sync-ryanhelms-deps.yml",
+      "owner": "shared",
+      "sha256": "994f2a3b0dbb71d9191db3cd3cc584c73165389930a4222696c7e82a4d5e141f"
+    },
+    {
+      "path": "site/deploy.config.json",
+      "owner": "shared",
+      "sha256": "1f4019d754a1635a80d60a8f4ebebf9be897810af0b7fe06b2fabd1b29f4c2b5"
+    },
+    {
+      "path": "site/plugin.site.json",
+      "owner": "shared",
+      "sha256": "57ea8bcf9d6af7fd1f0dffe088b9cc4d6fe78bc9a86fb09d100c3b26a140d14e"
+    },
+    {
+      "path": "docs/index.md",
+      "owner": "plugin",
+      "sha256": "42d6f50c8ae4f1d5a126e147cb24898f64967047449ac6195763a5428d7d1206"
+    },
+    {
+      "path": ".rules/config.json",
+      "owner": "rulebook",
+      "sha256": "448d605b421344b18a33e821f02e1010cc084907e4ce888c9b7ff0facb07de26"
+    },
+    {
+      "path": "site/scripts/check-docs-precommit.mjs",
+      "owner": "template",
+      "sha256": "e7c162269dff3c20b6953cb6320d5b6ffb12292ca9fd39109ae4178eac73903f"
+    },
+    {
+      "path": "site/scripts/validate-deploy-config.mjs",
+      "owner": "template",
+      "sha256": "099605df842815c7a8cc9699928f4becbaaf0ced7de4ace5c663ddc8de7c53e7"
+    },
+    {
+      "path": "site/scripts/configure-deploy.mjs",
+      "owner": "template",
+      "sha256": "a3605d232a5c52354c059c8ab8804497423b55d9829d596ce1f57b9620ad73d7"
+    },
+    {
+      "path": "site/scripts/sync-ryanhelms-deps.mjs",
+      "owner": "template",
+      "sha256": "dc1a3ae44fb55feae2b92e0a34dc089927205e0968cefe49621c1c0ac621df63"
+    }
+  ]
+}

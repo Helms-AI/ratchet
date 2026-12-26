@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "plugin": "ratchet",
+  "version": "0.1.0",
+  "forgeVersion": "1.1.0",
+  "templateRevision": "fb5de895375088f24d277d773b0b3f0740bb2d18",
+  "capabilities": {
+    "harnesses": [
+      "claude",
+      "codex",
+      "antigravity"
+    ],
+    "site": true,
+    "docs": true,
+    "ci": true,
+    "deploy": true,
+    "vendor": true,
+    "rulebook": true,
+    "hooks": true,
+    "spi": false
+  }
+}
